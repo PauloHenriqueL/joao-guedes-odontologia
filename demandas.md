@@ -16,7 +16,8 @@ Nenhuma.
   interesse, como pensa o cuidado, formação, dúvidas, contato (formulário que
   abre o WhatsApp) e rodapé. Testes E2E `D001_*`.
 - **D-002 Texto, logo e foto do João** — "Sobre mim" com o texto dele, nome
-  completo, logo real no rodapé/og e foto na abertura.
+  completo, logo real no rodapé/og e foto na abertura. Ícone da aba com a
+  assinatura (traço engrossado no de 32px).
 - **D-003 Menu ☰ no celular (ideia do site da Camila)** — seções e WhatsApp
   num menu. O selo "JG" foi testado e descartado: a assinatura fica no
   cabeçalho. CSS/JS versionados (`?v=N`). Teste `D003_CA1`.
