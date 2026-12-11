@@ -40,7 +40,7 @@ que o GitHub Pages não publica.
 
 Paleta (Herança Britânica): verde `#122B1E` (títulos, botões), conhaque
 `#89532B` (detalhes, hover), marfim `#EFEAD4` (fundo), tinta `#201B17`
-(texto). Fontes: Pinyon Script (assinatura, provisória até a arte do logo),
+(texto). Logo: `img/logo-verde.webp` e `img/logo-marfim.webp`, tiradas de `logo.jpeg` (fora do git). Fontes:
 Cormorant Garamond (títulos), Jost (texto).
 
 ## Ambientes

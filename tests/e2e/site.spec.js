@@ -18,7 +18,7 @@ test('D001_CA1 WhatsApp na primeira tela e todos os links com a mesma mensagem',
 test('D001_CA2 apresenta-se como acadêmico e o texto respeita a publicidade do CFO', async ({ page }) => {
   await page.goto('/');
 
-  await expect(page.getByRole('banner')).toContainText('João Guedes');
+  await expect(page.getByRole('banner').getByRole('img', { name: 'João Guedes Odontologia' })).toBeVisible();
   await expect(page.getByRole('contentinfo')).toContainText('Acadêmico de Odontologia · UFMG');
   // textContent, não innerText: innerText ignora as respostas das perguntas fechadas.
   const texto = await page.evaluate(() =>
@@ -52,18 +52,23 @@ test('D001_CA3 título, descrição, dados estruturados, robots e sitemap', asyn
 });
 
 test('D001_CA4 formulário abre o WhatsApp com nome e mensagem, sem enviar a lugar nenhum', async ({ page }) => {
+  // Captura o window.open em vez de abrir o wa.me: o teste não depende da rede.
+  await page.addInitScript(() => {
+    window.abertos = [];
+    window.open = (url) => window.abertos.push(url);
+  });
   await page.goto('/#contato');
 
   const enviar = page.getByRole('button', { name: 'Enviar pelo WhatsApp' });
   await enviar.click();
   await expect(page.getByLabel('Seu nome')).toHaveJSProperty('validity.valueMissing', true);
+  expect(await page.evaluate(() => window.abertos)).toEqual([]);
 
   await page.getByLabel('Seu nome').fill('Visitante Teste');
   await page.getByLabel('Mensagem').fill('Gostaria de falar sobre um projeto acadêmico.');
-  const [aba] = await Promise.all([page.waitForEvent('popup'), enviar.click()]);
-  const texto = new URL(aba.url()).searchParams.get('text');
-  expect(aba.url()).toContain(TELEFONE);
-  expect(texto).toBe(`${MENSAGEM} Meu nome é Visitante Teste.\n\nGostaria de falar sobre um projeto acadêmico.`);
+  await enviar.click();
+  const [url] = await page.evaluate(() => window.abertos);
+  expect(url).toBe(`https://wa.me/${TELEFONE}?text=${encodeURIComponent(`${MENSAGEM} Meu nome é Visitante Teste.\n\nGostaria de falar sobre um projeto acadêmico.`)}`);
 });
 
 test('D001_CA5 perguntas frequentes abrem e a página não rola de lado', async ({ page }) => {

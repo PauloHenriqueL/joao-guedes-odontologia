@@ -15,14 +15,15 @@ Nenhuma.
 - **D-001 Primeira versão do site** — página única: abertura, sobre, áreas de
   interesse, como pensa o cuidado, formação, dúvidas, contato (formulário que
   abre o WhatsApp) e rodapé. Testes E2E `D001_*`.
+- **D-002 Texto, logo e foto do João** — "Sobre mim" com o texto dele, nome
+  completo, logo real no cabeçalho/rodapé/og e foto na abertura.
 
 ## Pendências do briefing (precisam do João)
 
-- [ ] Arquivo da assinatura/logo (SVG ou PNG transparente). Hoje a assinatura é
-      a fonte Pinyon Script, provisória.
-- [ ] Foto profissional (vertical, fundo neutro). Hoje há um monograma no lugar.
+- [x] Logo (2026-12-11; fundo removido daqui. Se ele tiver SVG, melhor.)
+- [x] Foto de perfil (2026-12-11).
 - [ ] Certificados de cursos e congressos (nome, instituição, ano, PDF/imagem).
-- [ ] Texto "sobre mim" revisado por ele (a versão atual saiu do briefing).
+- [x] Texto "sobre mim" (enviado por ele em 2026-12-11).
 - [ ] Aprovar a mensagem do WhatsApp: "Olá, João! Vi seu site e gostaria de
       entrar em contato."
 - [ ] Domínio próprio (nome e compra). Ao mudar: CNAME, canonical, og:url,

@@ -14,12 +14,11 @@
     --tinta: #201B17;
     --tinta-suave: #4E463E;
     --linha: #D4CAA8;
-    --altura-header: 72px;
+    --altura-header: 88px;
     --largura: 1200px;
     --margem: 24px;
     --serifa: 'Cormorant Garamond', Georgia, serif;
     --sans: 'Jost', 'Helvetica Neue', Arial, sans-serif;
-    --script: 'Pinyon Script', cursive;
     --suave: cubic-bezier(0.22, 0.7, 0.2, 1);
 }
 
@@ -81,28 +80,10 @@ h1, h2, h3 {
     gap: 1.5rem;
 }
 
-.marca {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    line-height: 1;
-    color: var(--verde);
-}
-
-.assinatura {
-    font-family: var(--script);
-    font-size: 2rem;
-    font-weight: 400;
-    line-height: 1.1;
-}
-
-.marca-sub {
-    font-family: var(--sans);
-    font-size: 0.6rem;
-    font-weight: 500;
-    letter-spacing: 0.42em;
-    text-transform: uppercase;
-    margin-right: -0.42em;
+.marca img {
+    display: block;
+    height: 76px;
+    width: auto;
 }
 
 .nav {
@@ -264,17 +245,15 @@ h1, h2, h3 {
     background: var(--verde);
     outline: 1px solid var(--conhaque);
     outline-offset: 12px;
-    display: grid;
-    place-items: center;
     margin: 12px;
 }
 
-.monograma {
-    font-family: var(--serifa);
-    font-size: 6rem;
-    font-style: italic;
-    color: var(--marfim);
-    letter-spacing: 0.04em;
+.moldura img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: inherit;
 }
 
 /* Seções */
@@ -553,9 +532,11 @@ h1, h2, h3 {
     font-size: 0.9rem;
 }
 
-.assinatura-rodape {
-    font-size: 2.4rem;
-    color: var(--marfim);
+.logo-rodape {
+    justify-self: center;
+    width: 160px;
+    height: auto;
+    margin-bottom: 0.8rem;
 }
 
 .rodape-nota {
