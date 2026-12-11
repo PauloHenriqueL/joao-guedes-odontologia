@@ -384,11 +384,6 @@ h1, h2, h3 {
     max-width: 44rem;
 }
 
-.nota-clara {
-    margin-top: 0;
-    color: var(--tinta-suave);
-}
-
 /* Cartões das áreas */
 .grade {
     display: grid;
@@ -478,6 +473,43 @@ h1, h2, h3 {
 .formacao-item h3 {
     font-size: 1.7rem;
     margin: 0.3rem 0;
+}
+
+.listas {
+    display: grid;
+    gap: 2.5rem;
+}
+
+.lista-anos {
+    list-style: none;
+    margin-bottom: 2rem;
+}
+
+.lista-anos li {
+    display: grid;
+    grid-template-columns: 3.5rem 1fr;
+    gap: 0.5rem;
+    padding: 0.7rem 0;
+    border-bottom: 1px solid var(--linha);
+    font-size: 0.95rem;
+}
+
+.lista-anos span {
+    font-family: var(--serifa);
+    font-size: 1.05rem;
+    color: var(--conhaque);
+}
+
+.link-lattes {
+    display: inline-block;
+    color: var(--verde);
+    border-bottom: 1px solid var(--conhaque);
+    padding-bottom: 0.15rem;
+    letter-spacing: 0.05em;
+}
+
+.link-lattes:hover {
+    color: var(--conhaque);
 }
 
 .subtitulo {
@@ -651,6 +683,11 @@ summary:focus-visible {
 
     .formacao {
         grid-template-columns: repeat(2, 1fr);
+    }
+
+    .listas {
+        grid-template-columns: 1fr 1fr;
+        gap: 4rem;
     }
 }
 

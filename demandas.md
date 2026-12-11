@@ -20,15 +20,18 @@ Nenhuma.
 - **D-003 Menu ☰ no celular (ideia do site da Camila)** — seções e WhatsApp
   num menu. O selo "JG" foi testado e descartado: a assinatura fica no
   cabeçalho. CSS/JS versionados (`?v=N`). Teste `D003_CA1`.
+- **D-004 Formação completa e e-mail** — 8º período (conclusão jun/2028),
+  estágio na Mattos Concept, LAOD, extensão, cursos, congressos, link do
+  Lattes e e-mail no contato. Teste `D004_CA1`.
 
 ## Pendências do briefing (precisam do João)
 
 - [x] Logo (2026-12-11; fundo removido daqui. Se ele tiver SVG, melhor.)
 - [x] Foto de perfil (2026-12-11).
-- [ ] Certificados de cursos e congressos (nome, instituição, ano, PDF/imagem).
+- [x] Formação, estágio, liga, extensão, cursos e congressos (do Lattes, 2026-12-11;
+      as pesquisas de odontopediatria ficam de fora, a pedido dele).
 - [x] Texto "sobre mim" (enviado por ele em 2026-12-11).
-- [ ] Aprovar a mensagem do WhatsApp: "Olá, João! Vi seu site e gostaria de
-      entrar em contato."
+- [x] Mensagem do WhatsApp aprovada. E-mail: joaoguedes.odonto@gmail.com.
 - [ ] Domínio próprio (nome e compra). Ao mudar: CNAME, canonical, og:url,
       sitemap e robots.
 - [ ] Quando tiver CRO-MG: incluir nome + CRO no cabeçalho e rodapé e revisar

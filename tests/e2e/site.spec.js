@@ -114,3 +114,14 @@ test('D003_CA1 cabeçalho com a logo; no celular o menu abre, leva à seção e 
   await expect(page).toHaveURL(/#formacao$/);
   await expect(page.getByRole('heading', { name: 'Formação e atualização constante' })).toBeInViewport();
 });
+
+test('D004_CA1 formação com estágio, liga e Lattes; e-mail no contato', async ({ page }) => {
+  await page.goto('/#formacao');
+
+  const formacao = page.locator('#formacao');
+  await expect(formacao).toContainText('conclusão prevista em junho de 2028');
+  await expect(formacao).toContainText('Estágio na Clínica Mattos Concept');
+  await expect(formacao).toContainText('Liga de Oclusão e Desoclusão (LAOD)');
+  await expect(formacao.getByRole('link', { name: 'Ver currículo Lattes completo' })).toHaveAttribute('href', 'https://lattes.cnpq.br/6326426052815619');
+  await expect(page.locator('#contato').getByRole('link', { name: 'joaoguedes.odonto@gmail.com' })).toHaveAttribute('href', 'mailto:joaoguedes.odonto@gmail.com');
+});
