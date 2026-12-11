@@ -1,0 +1,11 @@
+{
+  "name": "joao-guedes-odontologia",
+  "private": true,
+  "scripts": {
+    "serve": "python3 -m http.server 4174",
+    "test": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2"
+  }
+}

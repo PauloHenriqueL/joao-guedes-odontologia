@@ -1,0 +1,14 @@
+# GitHub Pages publica a raiz da branch main: só o site vai ao ar.
+exclude:
+  - CLAUDE.md
+  - README.md
+  - REVIEW.md
+  - demandas.md
+  - scripts
+  - tests
+  - node_modules
+  - package.json
+  - package-lock.json
+  - playwright.config.js
+  - test-results
+  - playwright-report

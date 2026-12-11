@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+# Checagem rápida (kit): a suíte E2E inteira roda em segundos neste site.
+set -euo pipefail
+cd "$(dirname "$0")/.."
+npm test
