@@ -14,7 +14,7 @@
     --tinta: #201B17;
     --tinta-suave: #4E463E;
     --linha: #D4CAA8;
-    --altura-header: 72px;
+    --altura-header: 88px;
     --largura: 1200px;
     --margem: 24px;
     --serifa: 'Cormorant Garamond', Georgia, serif;
@@ -80,45 +80,10 @@ h1, h2, h3 {
     gap: 1.5rem;
 }
 
-.marca {
-    display: flex;
-    align-items: center;
-    gap: 0.75rem;
-}
-
-.selo {
-    display: grid;
-    place-items: center;
-    width: 46px;
-    height: 46px;
-    border-radius: 50%;
-    border: 1px solid var(--conhaque);
-    background: var(--verde);
-    color: var(--marfim);
-    font-family: var(--serifa);
-    font-size: 1.15rem;
-    font-style: italic;
-    letter-spacing: 0.04em;
-}
-
-.marca-texto {
-    display: flex;
-    flex-direction: column;
-    line-height: 1.15;
-}
-
-.marca-nome {
-    font-family: var(--serifa);
-    font-size: 1.3rem;
-    font-weight: 600;
-    color: var(--verde);
-}
-
-.marca-area {
-    font-size: 0.68rem;
-    letter-spacing: 0.22em;
-    text-transform: uppercase;
-    color: var(--tinta-suave);
+.marca img {
+    display: block;
+    height: 76px;
+    width: auto;
 }
 
 .menu-botao {

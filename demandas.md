@@ -17,8 +17,9 @@ Nenhuma.
   abre o WhatsApp) e rodapé. Testes E2E `D001_*`.
 - **D-002 Texto, logo e foto do João** — "Sobre mim" com o texto dele, nome
   completo, logo real no rodapé/og e foto na abertura.
-- **D-003 Cabeçalho no modelo do site da Camila** — selo "JG", nome e
-  "Odontologia"; no celular, menu ☰ com as seções e o WhatsApp. Teste `D003_CA1`.
+- **D-003 Menu ☰ no celular (ideia do site da Camila)** — seções e WhatsApp
+  num menu. O selo "JG" foi testado e descartado: a assinatura fica no
+  cabeçalho. CSS/JS versionados (`?v=N`). Teste `D003_CA1`.
 
 ## Pendências do briefing (precisam do João)
 
