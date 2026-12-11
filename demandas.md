@@ -23,6 +23,10 @@ Nenhuma.
 - **D-004 Formação completa e e-mail** — 8º período (conclusão jun/2028),
   estágio na Mattos Concept, LAOD, extensão, cursos, congressos, link do
   Lattes e e-mail no contato. Teste `D004_CA1`.
+- **D-005 Textos revisados pelo João** — "Sobre mim", áreas e "Como penso o
+  cuidado" com o texto que ele mandou (2026-12-11). Ajustes de ética: tirado
+  "avaliação feita na consulta" e "para você / o seu caso", porque ele ainda
+  não atende. O texto pessoal anterior ("natural do interior...") saiu.
 
 ## Pendências do briefing (precisam do João)
 
