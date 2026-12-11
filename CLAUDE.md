@@ -34,7 +34,7 @@ scripts/checar-rapido          # suíte E2E (desktop + mobile)
 
 ## Arquitetura
 
-`index.html` (conteúdo e dados estruturados), `styles.css`, `site.js`
+`index.html` (conteúdo e dados estruturados), `styles.css`, `site.js` (no HTML com `?v=N`: suba o N a cada mudança neles)
 (formulário → WhatsApp, revelação ao rolar) e `img/`. `_config.yml` lista o
 que o GitHub Pages não publica.
 
