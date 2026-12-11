@@ -27,7 +27,8 @@ Nenhuma.
 - **D-005 Textos revisados pelo João** — "Sobre mim", áreas e "Como penso o
   cuidado" com o texto que ele mandou (2026-12-11). Ajustes de ética: tirado
   "avaliação feita na consulta" e "para você / o seu caso", porque ele ainda
-  não atende. O texto pessoal anterior ("natural do interior...") saiu.
+  não atende. O "Sobre mim" junta o texto pessoal dele (origem, trajetória)
+  com o texto novo, sem repetir a apresentação.
 
 ## Pendências do briefing (precisam do João)
 
