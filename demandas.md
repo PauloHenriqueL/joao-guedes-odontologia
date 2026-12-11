@@ -16,7 +16,9 @@ Nenhuma.
   interesse, como pensa o cuidado, formação, dúvidas, contato (formulário que
   abre o WhatsApp) e rodapé. Testes E2E `D001_*`.
 - **D-002 Texto, logo e foto do João** — "Sobre mim" com o texto dele, nome
-  completo, logo real no cabeçalho/rodapé/og e foto na abertura.
+  completo, logo real no rodapé/og e foto na abertura.
+- **D-003 Cabeçalho no modelo do site da Camila** — selo "JG", nome e
+  "Odontologia"; no celular, menu ☰ com as seções e o WhatsApp. Teste `D003_CA1`.
 
 ## Pendências do briefing (precisam do João)
 

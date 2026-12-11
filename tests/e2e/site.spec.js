@@ -18,7 +18,7 @@ test('D001_CA1 WhatsApp na primeira tela e todos os links com a mesma mensagem',
 test('D001_CA2 apresenta-se como acadêmico e o texto respeita a publicidade do CFO', async ({ page }) => {
   await page.goto('/');
 
-  await expect(page.getByRole('banner').getByRole('img', { name: 'João Guedes Odontologia' })).toBeVisible();
+  await expect(page.getByRole('banner')).toContainText('João Guedes');
   await expect(page.getByRole('contentinfo')).toContainText('Acadêmico de Odontologia · UFMG');
   // textContent, não innerText: innerText ignora as respostas das perguntas fechadas.
   const texto = await page.evaluate(() =>
@@ -91,4 +91,27 @@ test('D001_CA6 sem erro no console e sem caminho absoluto', async ({ page }) => 
       .filter((v) => v.startsWith('/') && !v.startsWith('//')),
   );
   expect(absolutos).toEqual([]);
+});
+
+test('D003_CA1 cabeçalho com selo e nome; no celular o menu abre, leva à seção e fecha', async ({ page, isMobile }) => {
+  await page.goto('/');
+
+  const cabecalho = page.getByRole('banner');
+  await expect(cabecalho.getByText('Odontologia', { exact: true })).toBeVisible();
+  const botao = cabecalho.getByRole('button', { name: 'Abrir menu' });
+  const formacao = cabecalho.getByRole('link', { name: 'Formação' });
+
+  if (!isMobile) {
+    await expect(botao).toBeHidden();
+    await expect(formacao).toBeVisible();
+    return;
+  }
+  await expect(formacao).toBeHidden();
+  await botao.click();
+  await expect(cabecalho.getByRole('button', { name: 'Fechar menu' })).toHaveAttribute('aria-expanded', 'true');
+  await expect(cabecalho.getByRole('link', { name: 'WhatsApp' })).toBeVisible();
+  await formacao.click();
+  await expect(formacao).toBeHidden();
+  await expect(page).toHaveURL(/#formacao$/);
+  await expect(page.getByRole('heading', { name: 'Formação e atualização constante' })).toBeInViewport();
 });

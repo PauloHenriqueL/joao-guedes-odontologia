@@ -4,6 +4,20 @@
         header.classList.toggle('rolou', window.scrollY > 10);
     }, { passive: true });
 
+    var botaoMenu = document.querySelector('.menu-botao');
+    var menu = document.getElementById('menu');
+    function abrirMenu(aberto) {
+        menu.classList.toggle('aberto', aberto);
+        botaoMenu.setAttribute('aria-expanded', String(aberto));
+        botaoMenu.setAttribute('aria-label', aberto ? 'Fechar menu' : 'Abrir menu');
+    }
+    botaoMenu.addEventListener('click', function () {
+        abrirMenu(!menu.classList.contains('aberto'));
+    });
+    menu.addEventListener('click', function (evento) {
+        if (evento.target.closest('a')) abrirMenu(false);
+    });
+
     var observador = new IntersectionObserver(function (entradas) {
         entradas.forEach(function (entrada) {
             if (entrada.isIntersecting) {
