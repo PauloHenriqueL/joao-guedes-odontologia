@@ -2,7 +2,7 @@ const { test, expect } = require('@playwright/test');
 
 const TELEFONE = '5531984180999';
 const URL_SITE = 'https://paulohenriquel.github.io/joao-guedes-odontologia/';
-const MENSAGEM = 'Olá, João! Vi seu site e gostaria de entrar em contato.';
+const MENSAGEM = 'Olá, João! Vi o seu site e me identifiquei com a proposta de cuidado criterioso e estética natural. Podemos conversar?';
 const WHATSAPP = `https://wa.me/${TELEFONE}?text=${encodeURIComponent(MENSAGEM)}`;
 
 test('D001_CA1 WhatsApp na primeira tela e todos os links com a mesma mensagem', async ({ page }) => {
@@ -68,7 +68,7 @@ test('D001_CA4 formulário abre o WhatsApp com nome e mensagem, sem enviar a lug
   await page.getByLabel('Mensagem').fill('Gostaria de falar sobre um projeto acadêmico.');
   await enviar.click();
   const [url] = await page.evaluate(() => window.abertos);
-  expect(url).toBe(`https://wa.me/${TELEFONE}?text=${encodeURIComponent(`${MENSAGEM} Meu nome é Visitante Teste.\n\nGostaria de falar sobre um projeto acadêmico.`)}`);
+  expect(url).toBe(`https://wa.me/${TELEFONE}?text=${encodeURIComponent(`Olá, João! Vi o seu site e me identifiquei com a proposta de cuidado criterioso e estética natural. Meu nome é Visitante Teste.\n\nGostaria de falar sobre um projeto acadêmico.`)}`);
 });
 
 test('D001_CA5 perguntas frequentes abrem e a página não rola de lado', async ({ page }) => {

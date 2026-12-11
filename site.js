@@ -34,7 +34,7 @@
         evento.preventDefault();
         var nome = this.nome.value.trim();
         var mensagem = this.mensagem.value.trim();
-        var texto = 'Olá, João! Vi seu site e gostaria de entrar em contato. Meu nome é ' + nome + '.\n\n' + mensagem;
+        var texto = 'Olá, João! Vi o seu site e me identifiquei com a proposta de cuidado criterioso e estética natural. Meu nome é ' + nome + '.\n\n' + mensagem;
         window.open('https://wa.me/5531984180999?text=' + encodeURIComponent(texto), '_blank', 'noopener');
     });
 })();

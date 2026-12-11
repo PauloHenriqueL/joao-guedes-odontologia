@@ -37,7 +37,9 @@ Nenhuma.
 - [x] Formação, estágio, liga, extensão, cursos e congressos (do Lattes, 2026-12-11;
       as pesquisas de odontopediatria ficam de fora, a pedido dele).
 - [x] Texto "sobre mim" (enviado por ele em 2026-12-11).
-- [x] Mensagem do WhatsApp aprovada. E-mail: joaoguedes.odonto@gmail.com.
+- [x] Mensagem do WhatsApp (trocada em 2026-12-11): "Olá, João! Vi o seu site e me
+      identifiquei com a proposta de cuidado criterioso e estética natural.
+      Podemos conversar?" E-mail: joaoguedes.odonto@gmail.com.
 - [ ] Domínio próprio (nome e compra). Ao mudar: CNAME, canonical, og:url,
       sitemap e robots.
 - [ ] Quando tiver CRO-MG: incluir nome + CRO no cabeçalho e rodapé e revisar
