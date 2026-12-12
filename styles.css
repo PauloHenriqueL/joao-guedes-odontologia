@@ -59,14 +59,15 @@ h1, h2, h3 {
     inset: 0 0 auto;
     height: var(--altura-header);
     z-index: 100;
-    background: rgba(239, 234, 212, 0.94);
+    background: rgba(18, 43, 30, 0.96);
     backdrop-filter: blur(8px);
-    border-bottom: 1px solid var(--linha);
+    border-bottom: 1px solid rgba(239, 234, 212, 0.12);
+    color: var(--marfim);
     transition: box-shadow 0.4s;
 }
 
 .header.rolou {
-    box-shadow: 0 6px 24px rgba(32, 27, 23, 0.08);
+    box-shadow: 0 6px 24px rgba(0, 0, 0, 0.25);
 }
 
 .header-content {
@@ -91,7 +92,7 @@ h1, h2, h3 {
     place-items: center;
     width: 46px;
     height: 46px;
-    border: 1px solid var(--linha);
+    border: 1px solid rgba(239, 234, 212, 0.3);
     border-radius: 12px;
     background: transparent;
     cursor: pointer;
@@ -103,7 +104,7 @@ h1, h2, h3 {
     display: block;
     width: 18px;
     height: 1.5px;
-    background: var(--verde);
+    background: var(--marfim);
     transition: transform 0.3s var(--suave), background-color 0.3s;
 }
 
@@ -147,9 +148,9 @@ h1, h2, h3 {
     flex-direction: column;
     gap: 0;
     padding: 0.5rem var(--margem) 1.5rem;
-    background: var(--marfim);
-    border-bottom: 1px solid var(--linha);
-    box-shadow: 0 16px 32px rgba(32, 27, 23, 0.1);
+    background: var(--verde);
+    border-bottom: 1px solid rgba(239, 234, 212, 0.12);
+    box-shadow: 0 16px 32px rgba(0, 0, 0, 0.25);
     font-size: 0.85rem;
     letter-spacing: 0.16em;
     text-transform: uppercase;
@@ -161,7 +162,7 @@ h1, h2, h3 {
 
 .nav a:not(.btn) {
     padding: 0.9rem 0;
-    border-bottom: 1px solid var(--linha);
+    border-bottom: 1px solid rgba(239, 234, 212, 0.12);
 }
 
 .nav .btn {
@@ -179,7 +180,7 @@ h1, h2, h3 {
     bottom: 0;
     width: 100%;
     height: 1px;
-    background: var(--conhaque);
+    background: var(--conhaque-claro);
     transform: scaleX(0);
     transform-origin: left;
     transition: transform 0.35s var(--suave);
@@ -206,25 +207,6 @@ h1, h2, h3 {
     transition: background-color 0.3s, color 0.3s, border-color 0.3s;
 }
 
-.btn-principal {
-    background: var(--verde);
-    color: var(--marfim);
-}
-
-.btn-principal:hover {
-    background: var(--conhaque);
-}
-
-.btn-secundario {
-    border-color: var(--verde);
-    color: var(--verde);
-}
-
-.btn-secundario:hover {
-    border-color: var(--conhaque);
-    color: var(--conhaque);
-}
-
 .btn-claro {
     background: var(--marfim);
     color: var(--verde);
@@ -233,6 +215,26 @@ h1, h2, h3 {
 .btn-claro:hover {
     background: var(--conhaque);
     color: var(--marfim);
+}
+
+.btn-couro {
+    background: var(--conhaque);
+    color: var(--marfim);
+}
+
+.btn-couro:hover {
+    background: var(--conhaque-claro);
+    color: var(--verde);
+}
+
+.btn-contorno {
+    border-color: rgba(239, 234, 212, 0.6);
+    color: var(--marfim);
+}
+
+.btn-contorno:hover {
+    border-color: var(--conhaque-claro);
+    color: var(--conhaque-claro);
 }
 
 .btn-header {
@@ -269,6 +271,13 @@ h1, h2, h3 {
 
 /* Abertura */
 .hero {
+    background:
+        radial-gradient(ellipse at 70% 45%, rgba(239, 234, 212, 0.07), transparent 60%),
+        var(--verde);
+    color: var(--marfim);
+}
+
+.hero-conteudo {
     max-width: var(--largura);
     margin: 0 auto;
     padding: calc(var(--altura-header) + 3rem) var(--margem) 4rem;
@@ -277,18 +286,23 @@ h1, h2, h3 {
     align-items: center;
 }
 
+.hero .rotulo {
+    color: var(--conhaque-claro);
+}
+
 .hero-titulo {
     font-size: clamp(2.5rem, 8vw, 4.6rem);
     font-weight: 500;
+    color: var(--marfim);
     margin-bottom: 1.5rem;
 }
 
 .hero-titulo em {
-    color: var(--conhaque);
+    color: var(--conhaque-claro);
 }
 
 .hero-sub {
-    color: var(--tinta-suave);
+    opacity: 0.85;
     max-width: 36rem;
     margin-bottom: 2.2rem;
 }
@@ -304,21 +318,22 @@ h1, h2, h3 {
     font-size: 0.75rem;
     letter-spacing: 0.24em;
     text-transform: uppercase;
-    color: var(--tinta-suave);
+    opacity: 0.7;
 }
 
 .hero-retrato {
     justify-self: center;
-    width: min(100%, 280px);
+    width: min(100%, 260px);
 }
 
 .moldura {
     aspect-ratio: 4 / 5;
-    border-radius: 200px 200px 0 0;
+    border-radius: 50%;
     background: var(--verde);
-    outline: 1px solid var(--conhaque);
-    outline-offset: 12px;
+    outline: 1px solid var(--conhaque-claro);
+    outline-offset: 10px;
     margin: 12px;
+    box-shadow: 0 30px 60px rgba(0, 0, 0, 0.35);
 }
 
 .moldura img {
@@ -673,8 +688,8 @@ summary:focus-visible {
 
 /* Telas maiores */
 @media (min-width: 700px) {
-    .grade-4 {
-        grid-template-columns: repeat(2, 1fr);
+    .grade-3 {
+        grid-template-columns: repeat(3, 1fr);
     }
 
     .passos {
@@ -723,10 +738,10 @@ summary:focus-visible {
     }
 
     .hero-retrato {
-        width: min(100%, 380px);
+        width: min(100%, 400px);
     }
 
-    .hero {
+    .hero-conteudo {
         grid-template-columns: 1.25fr 1fr;
         min-height: 100vh;
         padding-bottom: 3rem;
@@ -741,7 +756,6 @@ summary:focus-visible {
         gap: 5rem;
     }
 
-    .grade-4,
     .passos {
         grid-template-columns: repeat(4, 1fr);
     }

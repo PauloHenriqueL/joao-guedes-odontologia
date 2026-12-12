@@ -75,7 +75,7 @@ test('D001_CA5 perguntas frequentes abrem e a página não rola de lado', async 
   await page.goto('/#duvidas');
 
   await page.getByText('Você já está atendendo pacientes?').click();
-  await expect(page.getByText('Ainda não. Estou na graduação')).toBeVisible();
+  await expect(page.getByText('Ainda não faço atendimento particular')).toBeVisible();
   const larguras = await page.evaluate(() => [document.documentElement.scrollWidth, window.innerWidth]);
   expect(larguras[0]).toBeLessThanOrEqual(larguras[1]);
 });
@@ -124,4 +124,14 @@ test('D004_CA1 formação com estágio, liga e Lattes; e-mail no contato', async
   await expect(formacao).toContainText('Liga de Oclusão e Desoclusão (LAOD)');
   await expect(formacao.getByRole('link', { name: 'Ver currículo Lattes completo' })).toHaveAttribute('href', 'https://lattes.cnpq.br/6326426052815619');
   await expect(page.locator('#contato').getByRole('link', { name: 'joaoguedes.odonto@gmail.com' })).toHaveAttribute('href', 'mailto:joaoguedes.odonto@gmail.com');
+});
+
+test('D006_CA1 três pilares, atendimento só na faculdade sob supervisão e foto oval', async ({ page }) => {
+  await page.goto('/');
+
+  const areas = page.locator('#areas');
+  await expect(areas.getByRole('heading', { level: 3 })).toHaveText(['Odontologia baseada em evidência', 'Promoção de saúde bucal', 'Harmonização orofacial']);
+  await expect(areas).toContainText('Meus atendimentos clínicos ocorrem na faculdade, sob supervisão, sem atendimento particular no momento.');
+  expect(await page.evaluate(() => document.body.textContent)).not.toMatch(/Clareamento|Traumatismo/);
+  await expect(page.locator('.moldura')).toHaveCSS('border-radius', '50%');
 });

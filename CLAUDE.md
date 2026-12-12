@@ -38,9 +38,9 @@ scripts/checar-rapido          # suíte E2E (desktop + mobile)
 (formulário → WhatsApp, revelação ao rolar) e `img/`. `_config.yml` lista o
 que o GitHub Pages não publica.
 
-Paleta (Herança Britânica): verde `#122B1E` (títulos, botões), conhaque
+Paleta (Herança Britânica): verde `#122B1E` (cabeçalho, abertura, títulos), conhaque
 `#89532B` (detalhes, hover), marfim `#EFEAD4` (fundo), tinta `#201B17`
-(texto). Logo: `img/logo-verde.webp` (cabeçalho) e `img/logo-marfim.webp` (rodapé), tiradas de `logo.jpeg` (fora do git). Fontes:
+(texto). Logo: `img/logo-marfim.webp` (cabeçalho e rodapé, os dois de fundo escuro), tirada de `logo.jpeg` (fora do git). Fontes:
 Cormorant Garamond (títulos), Jost (texto).
 
 ## Ambientes

@@ -30,6 +30,14 @@ Nenhuma.
   não atende. O "Sobre mim" junta o texto pessoal dele (origem, trajetória)
   com o texto novo, sem repetir a apresentação.
 
+- **D-006 Ajustes do João (PDF de 2026-12-12)** — nova frase da abertura,
+  "Sobre mim" em 3 parágrafos, pilares reduzidos a 3 (sem clareamento;
+  promoção de saúde bucal em II e HOF em III), aviso "atendimentos na
+  faculdade, sob supervisão", novo passo 1, sem a disciplina de Traumatismo.
+  Abertura e cabeçalho verde-escuros, foto em moldura oval, botões cor de
+  couro. Resposta do FAQ "já está atendendo?" alinhada ao aviso novo.
+  Teste `D006_CA1`.
+
 ## Pendências do briefing (precisam do João)
 
 - [x] Logo (2026-12-11; fundo removido daqui. Se ele tiver SVG, melhor.)
