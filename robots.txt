@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://paulohenriquel.github.io/joao-guedes-odontologia/sitemap.xml
+Sitemap: https://joaopedroguedes.com.br/sitemap.xml

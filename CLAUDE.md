@@ -45,9 +45,7 @@ Cormorant Garamond (títulos), Jost (texto).
 
 ## Ambientes
 
-- Local: porta 4174 · Produção: https://paulohenriquel.github.io/joao-guedes-odontologia/
-  (depois vai para o domínio dele; aí trocar canonical, og, sitemap, robots e
-  criar `CNAME`).
+- Local: porta 4174 · Produção: https://joaopedroguedes.com.br/
 - Deploy: GitHub Pages publica a raiz da branch `main` a cada push.
 - Repo: PauloHenriqueL/joao-guedes-odontologia.
 

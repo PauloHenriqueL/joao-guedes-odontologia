@@ -1,7 +1,7 @@
 const { test, expect } = require('@playwright/test');
 
 const TELEFONE = '5531984180999';
-const URL_SITE = 'https://paulohenriquel.github.io/joao-guedes-odontologia/';
+const URL_SITE = 'https://joaopedroguedes.com.br/';
 const MENSAGEM = 'Olá, João! Vi o seu site e me identifiquei com a proposta de cuidado criterioso e estética natural. Podemos conversar?';
 const WHATSAPP = `https://wa.me/${TELEFONE}?text=${encodeURIComponent(MENSAGEM)}`;
 
@@ -29,7 +29,9 @@ test('D001_CA2 apresenta-se como acadêmico e o texto respeita a publicidade do 
       ...Array.from(document.querySelectorAll('meta[content]'), (meta) => meta.content),
     ].join('\n'),
   );
-  expect(texto).not.toMatch(/\bDr\.|especialista|CRO|R\$|agend|antes e depois|garant/i);
+  // Prof. Dr. Hugo Alvim é o professor orientador na legenda da foto, não título do João.
+  const textoSemOrientador = texto.replace(/Prof\.\s+Dr\.\s+Hugo Alvim/g, '');
+  expect(textoSemOrientador).not.toMatch(/\bDr\.|especialista|CRO|R\$|agend|antes e depois|garant/i);
 });
 
 test('D001_CA3 título, descrição, dados estruturados, robots e sitemap', async ({ page, request }) => {
@@ -134,4 +136,16 @@ test('D006_CA1 três pilares, atendimento só na faculdade sob supervisão e fot
   await expect(areas).toContainText('Meus atendimentos clínicos ocorrem na faculdade, sob supervisão, sem atendimento particular no momento.');
   expect(await page.evaluate(() => document.body.textContent)).not.toMatch(/Clareamento|Traumatismo/);
   await expect(page.locator('.moldura')).toHaveCSS('border-radius', '50%');
+});
+
+test('D007_CA1 foto de atividade prática supervisionada na seção Sobre mim com legenda', async ({ page }) => {
+  await page.goto('/#sobre');
+
+  const figura = page.locator('#sobre .sobre-foto');
+  const img = figura.locator('img');
+  await expect(img).toBeVisible();
+  expect(await img.evaluate((el) => el.complete && el.naturalWidth > 0)).toBe(true);
+  await expect(figura.locator('figcaption')).toHaveText(
+    'Registro de atividade prática supervisionada na graduação, sob orientação do Prof. Dr. Hugo Alvim',
+  );
 });
