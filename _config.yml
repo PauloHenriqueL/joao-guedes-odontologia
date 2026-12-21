@@ -12,3 +12,4 @@ exclude:
   - playwright.config.js
   - test-results
   - playwright-report
+  - JOAO_2.PNG
