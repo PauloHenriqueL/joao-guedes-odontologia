@@ -393,7 +393,7 @@ h1, h2, h3 {
 
 .sobre-foto {
     margin-top: 2rem;
-    max-width: 320px;
+    max-width: 400px;
 }
 
 .sobre-moldura {
@@ -784,6 +784,16 @@ summary:focus-visible {
     .duas-colunas {
         grid-template-columns: 1fr 1fr;
         gap: 5rem;
+    }
+
+    #sobre .duas-colunas {
+        grid-template-columns: minmax(0, 400px) 1fr;
+        gap: 3.5rem;
+        align-items: center;
+    }
+
+    #sobre .texto-corrido {
+        max-width: 42rem;
     }
 
     .passos {
